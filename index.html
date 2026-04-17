@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Практична робота студента з використанням експериментальної фічі TC39 через Babel.">
+  <title>Практична робота — TC39 + Babel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="badge">Практична робота з HTML, CSS, JS</p>
+      <h1>Сторінка студента з експериментальною фічею TC39</h1>
+      <p class="subtitle">
+        На цій сторінці використано <strong>Pipeline Operator (|&gt;)</strong>,
+        який підключений через <strong>Babel</strong>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="student-title">
+      <h2 id="student-title">Інформація про студента</h2>
+      <div id="student-info"></div>
+    </section>
+
+    <section class="card" aria-labelledby="feature-title">
+      <h2 id="feature-title">Експериментальна фіча</h2>
+      <p>
+        У JavaScript-коді використано оператор <code>|&gt;</code> для поетапної обробки даних.
+        Це робить код читабельнішим: значення проходить через кілька функцій послідовно.
+      </p>
+      <pre><code>const result = text
+  |&gt; trimText(^^)
+  |&gt; capitalizeText(^^)
+  |&gt; addDot(^^);</code></pre>
+      <p id="feature-demo" class="demo-text"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Виконано для завдання з використанням TC39 proposal та Babel.</p>
+    </div>
+  </footer>
+
+  <script src="dist/app.js"></script>
+</body>
+</html>

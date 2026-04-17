@@ -1,0 +1,16 @@
+{
+  "name": "tc39-student-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Практична робота: сторінка студента з експериментальною фічею TC39 через Babel",
+  "scripts": {
+    "build": "babel src --out-dir dist",
+    "watch": "babel src --out-dir dist --watch"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.0",
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@babel/plugin-proposal-pipeline-operator": "^7.27.1"
+  }
+}
